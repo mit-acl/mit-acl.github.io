@@ -8,6 +8,8 @@ position: PhD
 title: PhD Candidate
 
 links:
+- type: Website
+  url: https://croshank.github.io/
 - type: GitHub
   url: https://github.com/croshank
 - type: Google Scholar
